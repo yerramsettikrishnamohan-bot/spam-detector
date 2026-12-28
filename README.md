@@ -1,7 +1,7 @@
 # SMS Spam Detector
 A web app that classifies SMS messages as spam or safe.
 
-**Live app:** PASTE-YOUR-LINK-HERE
+**Live app:**https://spam-detector-3evhzp94qxrkzfyhsbyr9g.streamlit.app
 
 - Tools: Python, pandas, scikit-learn, Streamlit
 - Model: Naive Bayes on the UCI SMS Spam Collection
